@@ -5,7 +5,7 @@
 <br/><br/>
 <img src="assets/toolkit.svg?v=1" alt="Tech Toolkit — Languages, Frontend, Backend, Database, AI, and Tools" width="100%" />
 <br/><br/>
-<img src="assets/card.svg?v=1" alt="Collectible Developer Trading Card — Rakesh Sharma R" width="440" />
+<img src="assets/card.svg?v=1" alt="Collectible Developer Trading Card — Rakesh Sharma R" width="420" />
 </div>
 <div align="center">
 <img src="assets/say-hi.svg?v=1" alt="Say Hi — Connect with Rakesh Sharma R" width="100%" />
